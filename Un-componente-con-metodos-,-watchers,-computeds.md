@@ -47,7 +47,10 @@ Vue.component("comp", {
 });
 
 
+
+
 //esta es la forma de llamar este componente
+
 
 /*<comp valor="Hola este es un componente vue"></comp>*/
 
