@@ -37,6 +37,7 @@ class Smartphone extends Dispositivo{
 }
 
 class Tablet extends Dispositivo{
+
     constructor(name){
         super(name);
     }
