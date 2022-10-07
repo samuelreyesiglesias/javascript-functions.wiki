@@ -5,18 +5,18 @@ Esto lo usamos desde archivo donde queremos importar los datos Javascript:
 
 
 
-<script type="module">
+`<script type="module">`
 
 
 
-        //Importamos libreria Necesaria para cargar Datos de Empresa, Marca, Sucursal!
+        `//Importamos libreria Necesaria para cargar Datos de Empresa, Marca, Sucursal!`
 
 
-        import {  wait, ShowInformationOfMarca } from './js/global/GlobalFrontsApp-Empresas.js';
+        `import {  wait, ShowInformationOfMarca } from './js/global/GlobalFrontsApp-Empresas.js';`
 
 
 
-    </script>
+    `</script>`
 
 
 
