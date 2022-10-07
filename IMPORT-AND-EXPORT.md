@@ -7,9 +7,14 @@ Esto lo usamos desde archivo donde queremos importar los datos Javascript:
 
 <script type="module">
 
+
+
         //Importamos libreria Necesaria para cargar Datos de Empresa, Marca, Sucursal!
 
+
         import {  wait, ShowInformationOfMarca } from './js/global/GlobalFrontsApp-Empresas.js';
+
+
 
     </script>
 
