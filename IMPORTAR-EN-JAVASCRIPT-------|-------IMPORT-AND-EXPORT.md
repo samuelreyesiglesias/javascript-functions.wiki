@@ -8,7 +8,7 @@ que hace referencia en proyectos WEB ASP NET CORE!
  
 
 
-<script type="module" src="~/js/global/GlobalFrontsApp-Empresas.js"></script>
+`<script type="module" src="~/js/global/GlobalFrontsApp-Empresas.js"></script>`
 
 
 
@@ -22,15 +22,15 @@ Esta es utilizando la etiqueta Script. y utilizando la palabra reservada import
 
 
 
-    <script type="module">
+ `   <script type="module">`
 
 
-        //import { wait, ShowInformationOfMarca } from "./js/global/GlobalFrontsApp-Empresas.js";
+        `//import { wait, ShowInformationOfMarca } from "./js/global/GlobalFrontsApp-Empresas.js";`
 
 
-        import * as FrontsApp from "/js/global/GlobalFrontsApp-Empresas.js";
+        `import * as FrontsApp from "/js/global/GlobalFrontsApp-Empresas.js";`
 
 
 
-    </script>
+    `</script>`
 
