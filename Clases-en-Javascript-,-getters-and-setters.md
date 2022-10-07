@@ -35,7 +35,6 @@ class Cursos{
 const CursoJsPOO = new Cursos('Js POO','Programacion',100);
 
 
-![e513d27ffb48633f56e221070fd0bfaa](https://user-images.githubusercontent.com/51006648/194660972-3bb705af-662b-4964-8b1e-3d0232414364.jpg)
 
 
 
