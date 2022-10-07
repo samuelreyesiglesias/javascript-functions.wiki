@@ -15,11 +15,15 @@ Por ejemplo un codigo basico para manejo de Fechas:
 
 
 
+
+
 `const FechaMaxima = new Date();`
 
 `FechaMaxima.setDate(FechaMaxima.getDate() + 6);`
 
 `FechaMaxima.toISOString().substring(0, 10);`
+
+
 
 
 
